@@ -2,14 +2,18 @@
 
 A small, clean PHP demo for the guest concierge. The interface is built with HTML, CSS, and vanilla JavaScript; `api.php` serves property facts and records demo requests to a local JSON file.
 
-## Run it locally
+## Preview it (no setup)
 
-1. Install PHP 8.1 or newer.
-2. Open a terminal in this folder.
-3. Run `php -S localhost:8000`.
-4. Visit <http://localhost:8000>.
+Open this folder and double-click `index.html`. The page and sample concierge answers work without PHP. In this preview mode, support requests are saved only in this browser and are not sent to staff.
 
-The API writes support requests to `data/requests.json`. The demo uses example property information and a simple keyword matcher. It does not connect to an AI provider, send notifications, or contact the Idylli team. Replace the example facts and support details before showing it as a live service.
+## Run with PHP
+
+Use PHP 8.1 or newer if you want requests recorded in `data/requests.json` instead of the browser. PHP must be installed and available as the `php` command.
+
+1. Double-click `start-demo.bat`, or run `php -S 127.0.0.1:8000` in a terminal opened in this folder.
+2. While that server window is open, visit <http://127.0.0.1:8000>.
+
+The localhost address is only valid while the local PHP server is running. This project uses example property information and a simple keyword matcher. It does not connect to an AI provider, send notifications, or contact the Idylli team. Replace the example facts and support details before showing it as a live service.
 
 ## Files
 
