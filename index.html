@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f5f0"><title>Idylli Homes — Your Marrakech stay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="side-panel">
+      <a class="brand" href="#" aria-label="Idylli Homes home"><span class="brand-mark">i</span><span><b>idylli</b><small>H O M E S</small></span></a>
+      <div class="side-label">YOUR STAY</div>
+      <button class="stay-card active"><span class="stay-thumb"></span><span><b>Riad Olive</b><small>Medina · Marrakech</small></span><span class="chevron">⌄</span></button>
+      <div class="side-label explore-label">EXPLORE</div>
+      <button class="side-link"><span>⌂</span>My stay</button><button class="side-link"><span>✧</span>Local guide</button><button class="side-link"><span>◷</span>My requests</button>
+      <div class="side-bottom"><div class="host-avatar">I</div><div><b>Your Idylli host</b><small>Here to make you feel at home</small></div><button class="more" aria-label="More options">···</button></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><div class="mobile-brand"><span class="brand-mark">i</span> idylli <small>HOMES</small></div><div class="stay-badge"><span class="live-dot"></span> YOUR STAY IS IN PROGRESS</div><div class="top-actions"><button class="language" id="language">EN <span>⌄</span></button><button class="profile" aria-label="Profile">A</button></div></header>
+      <section class="welcome"><div class="welcome-copy"><div class="eyebrow"><span class="sun">☼</span> A LITTLE HELP, A LOT OF HOSPITALITY</div><h1>Make yourself<br><em>at home.</em></h1><p>Welcome to Riad Olive. I’m here to make your stay in Marrakech feel effortless.</p><div class="welcome-meta"><span>✦ &nbsp;Curated for your stay</span><span class="meta-divider"></span><span>⌖ &nbsp;Marrakech, Morocco</span></div></div><div class="hero-image"><div class="image-caption"><span>01 / YOUR RIAD</span><b>A slower kind of stay</b></div></div></section>
+      <div class="content-grid">
+        <section class="concierge-card"><div class="card-heading"><div class="concierge-avatar"><span>i</span><i></i></div><div><b>Your personal concierge</b><small><span class="live-dot"></span> Here whenever you need me</small></div><button class="expand" aria-label="More">↗</button></div>
+          <div class="chat-area" id="chat"><div class="day-label">TODAY</div><div class="message assistant"><span class="mini-avatar">i</span><div><div class="bubble">Welcome to your Idylli Homes stay! I’m your virtual concierge. Ask me anything about the riad or let me know if you need a hand. What can I help you with?</div><time>Just now</time></div></div><div class="suggestions" id="suggestions"><button data-message="What’s the Wi-Fi password?">Wi-Fi details <span>↗</span></button><button data-message="What time is checkout?">Checkout time <span>↗</span></button><button data-message="Where can I find extra towels?">Extra towels <span>↗</span></button><button data-message="Share your local recommendations">Local recommendations <span>↗</span></button></div></div>
+          <form class="composer" id="composer"><button type="button" class="attach" aria-label="Add a request">＋</button><input id="message" placeholder="Ask me anything about your stay…" autocomplete="off"><button class="send" aria-label="Send message">↑</button></form><div class="chat-foot">A real person is always close by. <button id="supportLink">Contact our team <span>↗</span></button></div>
+        </section>
+        <aside class="right-rail"><div class="rail-heading"><span>HERE FOR YOU</span><span class="sparkle">✳</span></div><h2>Little things,<br>taken care of.</h2><p>From the practical to the delightful, consider us your inside track to a lovely stay.</p><button class="action-card" data-message="I need help with my room"><span class="action-icon">⌂</span><span><b>Something in the riad</b><small>Wi-Fi, amenities & more</small></span><span class="arrow">↗</span></button><button class="action-card" data-message="I’d like a local recommendation"><span class="action-icon">✳</span><span><b>Find your Marrakech</b><small>Places worth wandering to</small></span><span class="arrow">↗</span></button><button class="action-card" data-message="I need to report a maintenance issue"><span class="action-icon">♡</span><span><b>A little extra help</b><small>Requests & assistance</small></span><span class="arrow">↗</span></button><div class="support-note"><span class="support-icon">☏</span><div><b>Prefer a human?</b><p>Our local team is just a message away.</p><button id="supportLink2">Talk to our team <span>→</span></button></div></div></aside>
+      </div>
+      <footer><span>Made with care in Marrakech</span><span>Idylli Homes <i>·</i> Your stay, thoughtfully hosted</span></footer>
+    </main>
+  </div>
+  <dialog id="requestDialog" class="request-dialog"><form id="requestForm" method="dialog"><button type="button" class="dialog-close" id="closeDialog" aria-label="Close">×</button><div class="eyebrow">WE’RE HERE TO HELP</div><h2>Tell us a little more.</h2><p>Your request will be saved in this local demo for your host to review.</p><label for="requestCategory">What do you need?</label><select id="requestCategory"><option>Guest assistance</option><option>Extra towels or supplies</option><option>Cleaning</option><option>Maintenance</option><option>Late checkout</option></select><label for="requestDescription">A few details</label><textarea id="requestDescription" rows="4" placeholder="How can we help?" required></textarea><button class="request-submit" type="submit">Send request <span>→</span></button></form></dialog>
+  <div class="toast" id="toast" role="status"></div><script src="app.js"></script>
+</body></html>
